@@ -1,0 +1,15 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
